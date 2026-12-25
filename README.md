@@ -2,7 +2,7 @@
 
 An Excel dashboard analysing 50,000 sales orders from 2022 and 2023.
 
-![Dashboard](dashboard.png)
+![Dashboard](Amazonsales.png)
 
 ## Objective
 Find how sales differ by product category, region, payment method and time.
